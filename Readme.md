@@ -1,4 +1,4 @@
-# Log Analyzer v3.0
+# Log Analyzer 
 
 A simple Bash script to analyze system authentication logs and detect failed login attempts.
 
@@ -60,6 +60,4 @@ Cybersecurity Student | Bash Learner
 
 ---
 
-## License
 
-MIT License – free to use and modify.
